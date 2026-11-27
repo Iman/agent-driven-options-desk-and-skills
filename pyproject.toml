@@ -1,0 +1,10 @@
+# Repository metadata only. Nothing is built from this directory: the
+# packages are shell/, engine/ and agent/. Directory listings such as Glama
+# read the licence from here when GitHub does not recognise PolyForm.
+[project]
+name = "option-desk"
+version = "0.3.0.post1"
+license = "PolyForm-Noncommercial-1.0.0"
+
+[tool.uv]
+package = false
